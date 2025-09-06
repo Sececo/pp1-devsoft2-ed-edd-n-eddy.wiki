@@ -88,12 +88,12 @@ Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores pa
 
 ---
 
-### **HU-09 — Monitorear medidas ambientales**❤️
+### **HU-09 — Monitorear variables ambientales**💚
 **Historia:**  
-Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores para proteger su salud.
+Como **cliente**, quiero **monitorear el estado de mi casa**, si hay fugas de gas, humedad, humo, entre otras.
 
 **Criterios de aceptación:**
-- La app muestra **ritmo cardíaco, oxígeno y presión arterial**.
+- La app muestra **humedad, niveles de Co2, presencia de gas natural, humo y temperatura**.
 - Si un valor es **crítico**, se dispara una **alerta inmediata**.
 - Los datos históricos pueden **consultarse por fecha**.
 
