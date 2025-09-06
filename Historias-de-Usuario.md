@@ -1,6 +1,6 @@
-## Historias de Usuario
+## Historias de Usuario 🗒️
 
-### **HU-01 — Registrar ubicaciones**
+### **HU-01 — Registrar ubicaciones** 🏡
 **Historia:**  
 Como **cliente**, quiero registrar mis ubicaciones para poder monitorearlas.
 
@@ -11,7 +11,7 @@ Como **cliente**, quiero registrar mis ubicaciones para poder monitorearlas.
 
 ---
 
-### **HU-02 — Recibir alertas**
+### **HU-02 — Recibir alertas** 🚨
 **Historia:**  
 Como **cliente**, quiero recibir alertas por **SMS y correo electrónico** para actuar ante eventos sospechosos.
 
@@ -22,7 +22,7 @@ Como **cliente**, quiero recibir alertas por **SMS y correo electrónico** para 
 
 ---
 
-### **HU-03 — Visualizar ubicaciones en mapa**
+### **HU-03 — Visualizar ubicaciones en mapa** 🗺️
 **Historia:**  
 Como **operador**, quiero visualizar en un **mapa** todas las ubicaciones para monitorear incidentes rápidamente.
 
@@ -33,7 +33,7 @@ Como **operador**, quiero visualizar en un **mapa** todas las ubicaciones para m
 
 ---
 
-### **HU-04 — Activar botón de pánico**
+### **HU-04 — Activar botón de pánico** 🆘
 **Historia:**  
 Como **cliente**, quiero activar el **botón de pánico** para solicitar ayuda inmediata.
 
@@ -44,7 +44,7 @@ Como **cliente**, quiero activar el **botón de pánico** para solicitar ayuda i
 
 ---
 
-### **HU-05 — Definir reglas personalizadas**
+### **HU-05 — Definir reglas personalizadas** ✍️
 **Historia:**  
 Como **administrador**, quiero definir **reglas personalizadas** para automatizar las alertas.
 
@@ -55,7 +55,7 @@ Como **administrador**, quiero definir **reglas personalizadas** para automatiza
 
 ---
 
-### **HU-06 — Generar reportes históricos**
+### **HU-06 — Generar reportes históricos**  📊
 **Historia:**  
 Como **cliente**, quiero generar **reportes filtrados por fechas** para analizar patrones de seguridad.
 
@@ -66,7 +66,7 @@ Como **cliente**, quiero generar **reportes filtrados por fechas** para analizar
 
 ---
 
-### **HU-07 — Pérdida de comunicación**
+### **HU-07 — Pérdida de comunicación** 📡
 **Historia:**  
 Como **operador**, quiero recibir **notificaciones** cuando una ubicación **pierda comunicación** para tomar acciones rápidas.
 
@@ -77,7 +77,7 @@ Como **operador**, quiero recibir **notificaciones** cuando una ubicación **pie
 
 ---
 
-### **HU-08 — Monitorear signos vitales**
+### **HU-08 — Monitorear signos vitales**❤️
 **Historia:**  
 Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores para proteger su salud.
 
@@ -88,18 +88,29 @@ Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores pa
 
 ---
 
-### **HU-09 — Gestionar operadores**
+### **HU-09 — Monitorear medidas ambientales**❤️
+**Historia:**  
+Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores para proteger su salud.
+
+**Criterios de aceptación:**
+- La app muestra **ritmo cardíaco, oxígeno y presión arterial**.
+- Si un valor es **crítico**, se dispara una **alerta inmediata**.
+- Los datos históricos pueden **consultarse por fecha**.
+
+---
+
+### **HU-10 — Gestionar operadores** 👥
 **Historia:**  
 Como **administrador**, quiero **gestionar los operadores** de la central para optimizar la **capacidad de atención**.
 
 **Criterios de aceptación:**
 - Se pueden **agregar, editar y eliminar** operadores.
-- Se registran **todas las actividades** para auditoría.
+- Se registran **todas las actividades** para auditoría. 🕵️‍♂️
 - Máximo **100 operadores simultáneos**.
 
 ---
 
-### **HU-10 — Gestionar dispositivos**
+### **HU-11 — Gestionar dispositivos** ⚙️
 **Historia:**  
 Como **cliente**, quiero **consultar y administrar mis dispositivos** conectados para validar su **correcto funcionamiento**.
 
