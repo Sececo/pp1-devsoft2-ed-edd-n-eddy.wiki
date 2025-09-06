@@ -1,8 +1,5 @@
 # 📌 Priorización de ASR mediante Escenarios de Calidad
 
-La priorización de los *ASR* se basa en los objetivos del negocio, los requerimientos no funcionales (RNF) y la criticidad de cada atributo de calidad.  
-Los escenarios permiten evaluar *cómo reacciona el sistema* ante eventos clave.
-
 ---
 
 ## 📊 Tabla de Priorización
