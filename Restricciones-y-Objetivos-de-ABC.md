@@ -28,7 +28,7 @@
 
 - **Lenguaje:** Desarrollar el sistema usando **Python**.
 - **Base de datos:** Usar **PostgreSQL** para almacenamiento de datos.
-- **Servicios de mensajería:** Integración con Api´s o servicios similares para SMS y correo.
+- **Servicios de mensajería:** Integración con Apis o servicios similares para SMS y correo.
 - **Plataforma web:** Debe ser **responsiva** y compatible con navegadores modernos.
 - **Integración IoT:** Debe soportar sensores, botones de pánico y protocolos como **MQTT**.
 - **API RESTful:** Todas las comunicaciones externas deben implementarse mediante API seguras.
