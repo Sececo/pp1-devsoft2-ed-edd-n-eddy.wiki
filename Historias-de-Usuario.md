@@ -88,18 +88,7 @@ Como **cliente**, quiero **monitorear los signos vitales** de adultos mayores pa
 
 ---
 
-### **HU-09 — Monitorear variables ambientales**💚
-**Historia:**  
-Como **cliente**, quiero **monitorear el estado de mi casa**, si hay fugas de gas, humedad, humo, entre otras.
-
-**Criterios de aceptación:**
-- La app muestra **humedad, niveles de Co2, presencia de gas natural, humo y temperatura**.
-- Si un valor es **crítico**, se dispara una **alerta inmediata**.
-- Los datos históricos pueden **consultarse por fecha**.
-
----
-
-### **HU-10 — Gestionar operadores** 👥
+### **HU-09 — Gestionar operadores** 👥
 **Historia:**  
 Como **administrador**, quiero **gestionar los operadores** de la central para optimizar la **capacidad de atención**.
 
@@ -110,7 +99,7 @@ Como **administrador**, quiero **gestionar los operadores** de la central para o
 
 ---
 
-### **HU-11 — Gestionar dispositivos** ⚙️
+### **HU-10 — Gestionar dispositivos** ⚙️
 **Historia:**  
 Como **cliente**, quiero **consultar y administrar mis dispositivos** conectados para validar su **correcto funcionamiento**.
 
